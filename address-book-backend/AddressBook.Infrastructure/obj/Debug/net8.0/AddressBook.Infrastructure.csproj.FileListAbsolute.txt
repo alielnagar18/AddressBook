@@ -1,0 +1,51 @@
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.deps.json
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.runtimeconfig.json
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.AssemblyInfo.cs
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressB.106D0923.Up2Date
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\refint\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.genruntimeconfig.cache
+D:\Ali\ASP.NET\address book\AddressBook.Infrastructure\obj\Debug\net8.0\ref\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.deps.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.runtimeconfig.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressB.106D0923.Up2Date
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\refint\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.genruntimeconfig.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\ref\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.deps.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.runtimeconfig.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressB.106D0923.Up2Date
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\refint\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\AddressBook.Infrastructure.genruntimeconfig.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Infrastructure\obj\Debug\net8.0\ref\AddressBook.Infrastructure.dll

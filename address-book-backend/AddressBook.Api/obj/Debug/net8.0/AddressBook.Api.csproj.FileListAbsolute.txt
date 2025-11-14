@@ -1,0 +1,474 @@
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.AssemblyInfo.cs
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\appsettings.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.exe
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.deps.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.runtimeconfig.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AutoMapper.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Azure.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Azure.Identity.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ClosedXML.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\RBush.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.AddressBook.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.AddressBook.Api.props
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AddressBook.Api.props
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AddressBook.Api.props
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\scopedcss\bundle\AddressBook.Api.styles.css
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressB.DA2DFD0E.Up2Date
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\refint\AddressBook.Api.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.genruntimeconfig.cache
+D:\Ali\ASP.NET\address book\AddressBook.Api\obj\Debug\net8.0\ref\AddressBook.Api.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.staticwebassets.runtime.json
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Humanizer.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.CodeDom.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Ali\ASP.NET\address book\AddressBook.Api\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\appsettings.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.staticwebassets.runtime.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.exe
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.deps.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.runtimeconfig.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AutoMapper.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Azure.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Azure.Identity.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ClosedXML.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Humanizer.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\RBush.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.CodeDom.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.AddressBook.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.AddressBook.Api.props
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AddressBook.Api.props
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AddressBook.Api.props
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\scopedcss\bundle\AddressBook.Api.styles.css
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressB.DA2DFD0E.Up2Date
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\refint\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.genruntimeconfig.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Api\obj\Debug\net8.0\ref\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\appsettings.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.staticwebassets.runtime.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.exe
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.deps.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.runtimeconfig.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Api.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AutoMapper.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AutoMapper.Extensions.Microsoft.DependencyInjection.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Azure.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Azure.Identity.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ClosedXML.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ClosedXML.Parser.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\DocumentFormat.OpenXml.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\DocumentFormat.OpenXml.Framework.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ExcelNumberFormat.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Humanizer.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Newtonsoft.Json.Bson.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\RBush.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\SixLabors.Fonts.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.CodeDom.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.IO.Packaging.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\bin\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.MvcApplicationPartsAssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.MvcApplicationPartsAssemblyInfo.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets.build.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets.development.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.AddressBook.Api.Microsoft.AspNetCore.StaticWebAssets.props
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.build.AddressBook.Api.props
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.AddressBook.Api.props
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.AddressBook.Api.props
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\staticwebassets.pack.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\scopedcss\bundle\AddressBook.Api.styles.css
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressB.DA2DFD0E.Up2Date
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\refint\AddressBook.Api.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\AddressBook.Api.genruntimeconfig.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Api\obj\Debug\net8.0\ref\AddressBook.Api.dll

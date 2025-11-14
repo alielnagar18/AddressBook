@@ -1,0 +1,33 @@
+D:\Ali\ASP.NET\address book\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.deps.json
+D:\Ali\ASP.NET\address book\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.AssemblyInfo.cs
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\refint\AddressBook.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Core\obj\Debug\net8.0\ref\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.deps.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\refint\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Core\obj\Debug\net8.0\ref\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.deps.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\refint\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Core\obj\Debug\net8.0\ref\AddressBook.Core.dll

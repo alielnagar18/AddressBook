@@ -1,0 +1,16 @@
+<div class="container">
+  <h1>Address Book</h1>
+  <hr>
+
+  <nav class="mb-3">
+    <!-- Logout button appears ONLY if logged in AND not on login/signup -->
+    <button
+      *ngIf="auth.isLoggedIn() && showLogout"
+      class="btn btn-sm btn-warning"
+      (click)="logout()">
+      Logout
+    </button>
+  </nav>
+
+  <router-outlet></router-outlet>
+</div>

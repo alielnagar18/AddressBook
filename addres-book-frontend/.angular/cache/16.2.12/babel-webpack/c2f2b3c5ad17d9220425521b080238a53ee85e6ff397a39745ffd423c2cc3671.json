@@ -1,0 +1,1 @@
+{"ast":null,"code":"export class AppComponent {\n  constructor(auth, router) {\n    this.auth = auth;\n    this.router = router;\n  }\n  logout() {\n    this.auth.logout();\n    this.router.navigate(['/login']);\n  }\n}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

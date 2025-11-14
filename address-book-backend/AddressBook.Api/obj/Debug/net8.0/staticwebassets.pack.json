@@ -1,0 +1,41 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\Ali\\ASP.NET\\AddressBook\\address-book-BackEnd\\AddressBook.Api\\wwwroot\\images\\0f5974e8-7c21-497c-805a-e555ce6e4559.jpeg",
+      "PackagePath": "staticwebassets\\images\\0f5974e8-7c21-497c-805a-e555ce6e4559.jpeg"
+    },
+    {
+      "Id": "D:\\Ali\\ASP.NET\\AddressBook\\address-book-BackEnd\\AddressBook.Api\\wwwroot\\images\\3aa5bbfd-5349-412a-b0b7-b5fdfc9d5a59.jpeg",
+      "PackagePath": "staticwebassets\\images\\3aa5bbfd-5349-412a-b0b7-b5fdfc9d5a59.jpeg"
+    },
+    {
+      "Id": "D:\\Ali\\ASP.NET\\AddressBook\\address-book-BackEnd\\AddressBook.Api\\wwwroot\\images\\91d2c729-aba0-4308-93af-4b0755c72174.jpeg",
+      "PackagePath": "staticwebassets\\images\\91d2c729-aba0-4308-93af-4b0755c72174.jpeg"
+    },
+    {
+      "Id": "D:\\Ali\\ASP.NET\\AddressBook\\address-book-BackEnd\\AddressBook.Api\\wwwroot\\images\\9e025a4d-befa-4dea-bacd-8ffe82c90a9a.jpeg",
+      "PackagePath": "staticwebassets\\images\\9e025a4d-befa-4dea-bacd-8ffe82c90a9a.jpeg"
+    },
+    {
+      "Id": "D:\\Ali\\ASP.NET\\AddressBook\\address-book-BackEnd\\AddressBook.Api\\wwwroot\\images\\a765f306-e454-479b-ae1b-2c2097f2bf38.ico",
+      "PackagePath": "staticwebassets\\images\\a765f306-e454-479b-ae1b-2c2097f2bf38.ico"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.AddressBook.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.AddressBook.Api.props",
+      "PackagePath": "build\\AddressBook.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.AddressBook.Api.props",
+      "PackagePath": "buildMultiTargeting\\AddressBook.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.AddressBook.Api.props",
+      "PackagePath": "buildTransitive\\AddressBook.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

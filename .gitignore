@@ -1,0 +1,21 @@
+# Ignore Node.js dependencies
+address-book-frontend/node_modules/
+**/node_modules/
+
+# Ignore Angular build output
+address-book-frontend/dist/
+
+# Ignore .NET build files
+address-book-backend/bin/
+address-book-backend/obj/
+
+# Ignore Visual Studio/IDE files
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db

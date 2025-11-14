@@ -1,0 +1,133 @@
+<div class="container mt-4">
+
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Contacts</h2>
+    <button class="btn btn-primary" (click)="openCreate()">+ Add Contact</button>
+  </div>
+
+  <div class="card p-3 mb-3 shadow-sm">
+    <div class="row g-2">
+      <div class="col-md-4">
+        <input class="form-control" placeholder="Search" [(ngModel)]="q">
+      </div>
+      <div class="col-md-3">
+        <input type="date" class="form-control" [(ngModel)]="FromDate">
+      </div>
+      <div class="col-md-3">
+        <input type="date" class="form-control" [(ngModel)]="ToDate">
+      </div>
+      <div class="col-md-2 d-grid">
+        <button class="btn btn-secondary" (click)="search()">Search</button>
+      </div>
+    </div>
+  </div>
+
+  <table class="table table-bordered table-hover">
+    <thead class="table-light">
+      <tr>
+        <th>Photo</th>
+        <th>Name</th>
+        <th>Mobile</th>
+        <th>Age</th>
+        <th>BirthDate</th>
+        <th>Email</th>
+        <th style="width:150px;">Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let c of items">
+        <td><img *ngIf="c.photoPath" [src]="apiBase + c.photoPath" width="60" class="rounded"></td>
+        <td>{{c.fullName}}</td>
+        <td>{{c.mobile}}</td>
+        <td>{{c.age}}</td>
+        <td>{{c.birthDate | date:'dd/MM/yyyy'}}</td>
+        <td>{{c.email}}</td>
+        <td>
+          <button class="btn btn-sm btn-warning me-1" (click)="openEdit(c)">Edit</button>
+          <button class="btn btn-sm btn-danger" (click)="remove(c.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
+
+<!-- MODAL -->
+<div class="modal fade show d-block" *ngIf="modalVisible" style="background:rgba(0,0,0,0.6)">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">{{modalMode === 'edit' ? 'Edit Contact' : 'Add Contact'}}</h5>
+        <button class="btn-close" (click)="closeModal()"></button>
+      </div>
+
+      <div class="modal-body">
+        <!-- your modal form stays the same -->
+        <ng-container *ngTemplateOutlet="modalForm"></ng-container>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<ng-template #modalForm>
+<form (submit)="saveFromModal($event)">
+    <!-- Full Name -->
+    <div class="mb-3">
+      <label>Full Name</label>
+      <input class="form-control" [(ngModel)]="modalModel.fullName" name="mf" required />
+    </div>
+
+    <!-- Job -->
+    <div class="mb-3">
+      <label>Job</label>
+      <select class="form-select" [(ngModel)]="modalModel.jobId" name="mjob" required>
+        <option [ngValue]="null">-- Select Job --</option>
+        <option *ngFor="let j of jobs" [ngValue]="j.id">{{ j.name }}</option>
+      </select>
+    </div>
+
+    <!-- Department -->
+    <div class="mb-3">
+      <label>Department</label>
+      <select class="form-select" [(ngModel)]="modalModel.departmentId" name="mdept" required>
+        <option [ngValue]="null">-- Select Department --</option>
+        <option *ngFor="let d of departments" [ngValue]="d.id">{{ d.name }}</option>
+      </select>
+    </div>
+
+    <!-- Mobile -->
+    <div class="mb-3">
+      <label>Mobile</label>
+      <input class="form-control" [(ngModel)]="modalModel.mobile" name="mm">
+    </div>
+
+    <!-- Email -->
+    <div class="mb-3">
+      <label>Email</label>
+      <input type="email" class="form-control" [(ngModel)]="modalModel.email" name="me">
+    </div>
+
+    <!-- Birth Date -->
+    <div class="mb-3">
+      <label>Birth Date</label>
+      <input type="date" class="form-control" [(ngModel)]="modalModel.birthDate" name="mb">
+    </div>
+
+    <!-- Address -->
+    <div class="mb-3">
+      <label>Address</label>
+      <input class="form-control" [(ngModel)]="modalModel.address" name="maddr">
+    </div>
+
+    <!-- Photo -->
+    <div class="mb-3">
+      <label>Photo</label>
+      <input type="file" class="form-control" (change)="onModalFile($event)">
+    </div>
+
+    <button class="btn btn-primary w-100">
+      {{ modalMode === 'edit' ? 'Save' : 'Create' }}
+    </button>
+  </form>
+</ng-template>

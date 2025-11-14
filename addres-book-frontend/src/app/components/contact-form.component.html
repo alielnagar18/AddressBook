@@ -1,0 +1,70 @@
+<div class="container mt-4" style="max-width: 600px;">
+  <div class="card shadow">
+    <div class="card-body">
+
+      <h3>{{ isEdit ? 'Edit' : 'Add' }} Contact</h3>
+      <hr>
+
+      <form (submit)="onSubmit($event)">
+
+        <!-- Full Name -->
+        <div class="mb-3">
+          <label>Full Name</label>
+          <input class="form-control" [(ngModel)]="model.fullName" name="fn" required />
+        </div>
+
+        <!-- Job -->
+        <div class="mb-3">
+          <label>Job</label>
+          <select class="form-select" [(ngModel)]="model.jobId" name="job" required>
+            <option [ngValue]="null">-- Select Job --</option>
+            <option *ngFor="let j of jobs" [ngValue]="j.id">{{ j.name }}</option>
+          </select>
+        </div>
+
+        <!-- Department -->
+        <div class="mb-3">
+          <label>Department</label>
+          <select class="form-select" [(ngModel)]="model.departmentId" name="dept" required>
+            <option [ngValue]="null">-- Select Department --</option>
+            <option *ngFor="let d of departments" [ngValue]="d.id">{{ d.name }}</option>
+          </select>
+        </div>
+
+        <!-- Mobile -->
+        <div class="mb-3">
+          <label>Mobile</label>
+          <input class="form-control" [(ngModel)]="model.mobile" name="m">
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+          <label>Email</label>
+          <input class="form-control" type="email" [(ngModel)]="model.email" name="e">
+        </div>
+
+        <!-- Birth date -->
+        <div class="mb-3">
+          <label>Birth Date</label>
+          <input type="date" class="form-control" [(ngModel)]="model.birthDate" name="b">
+        </div>
+
+        <!-- Address -->
+        <div class="mb-3">
+          <label>Address</label>
+          <input class="form-control" [(ngModel)]="model.address" name="addr">
+        </div>
+
+        <!-- Photo -->
+        <div class="mb-3">
+          <label>Photo</label>
+          <input type="file" class="form-control" (change)="onFile($event)">
+          <img *ngIf="model.photoPath" [src]="apiBase + model.photoPath" width="120" class="mt-2 rounded">
+        </div>
+
+        <button class="btn btn-primary w-100">{{ isEdit ? 'Save' : 'Create' }}</button>
+      </form>
+
+    </div>
+  </div>
+</div>

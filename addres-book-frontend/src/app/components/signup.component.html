@@ -1,0 +1,28 @@
+<div class="container mt-5" style="max-width: 420px;">
+  <div class="card shadow">
+    <div class="card-body">
+      <h3 class="text-center mb-4">Sign Up</h3>
+
+      <div *ngIf="error" class="alert alert-danger">{{error}}</div>
+      <div *ngIf="message" class="alert alert-success">{{message}}</div>
+
+      <form (submit)="submit(); $event.preventDefault()">
+        <div class="mb-3">
+          <label>Username</label>
+          <input class="form-control" [(ngModel)]="username" name="u" required />
+        </div>
+
+        <div class="mb-3">
+          <label>Password</label>
+          <input class="form-control" type="password" [(ngModel)]="password" name="p" required />
+        </div>
+
+        <button class="btn btn-success w-100">Sign Up</button>
+      </form>
+
+      <div class="text-center mt-3">
+        <a routerLink="/login">Already have an account?</a>
+      </div>
+    </div>
+  </div>
+</div>

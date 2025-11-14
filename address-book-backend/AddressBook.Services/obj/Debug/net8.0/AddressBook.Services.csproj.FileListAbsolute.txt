@@ -1,0 +1,51 @@
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.deps.json
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Services\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.AssemblyInfo.cs
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressB.FEA86E3E.Up2Date
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\refint\AddressBook.Services.dll
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\address book\AddressBook.Services\obj\Debug\net8.0\ref\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.deps.json
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressB.FEA86E3E.Up2Date
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\refint\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\AddressBook\address book-BackEnd\AddressBook.Services\obj\Debug\net8.0\ref\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.deps.json
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Core.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Infrastructure.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Core.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\bin\Debug\net8.0\AddressBook.Infrastructure.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.csproj.AssemblyReference.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.GeneratedMSBuildEditorConfig.editorconfig
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.AssemblyInfoInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.AssemblyInfo.cs
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.csproj.CoreCompileInputs.cache
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressB.FEA86E3E.Up2Date
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\refint\AddressBook.Services.dll
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\AddressBook.Services.pdb
+D:\Ali\ASP.NET\AddressBook\address-book-BackEnd\AddressBook.Services\obj\Debug\net8.0\ref\AddressBook.Services.dll
